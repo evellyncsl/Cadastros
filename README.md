@@ -14,8 +14,11 @@ Tecnologias Utilizadas
 Funcionalidades
 
 ✔️ Criar usuários
+
 ✔️ Listar usuários cadastrados
+
 ✔️ Atualizar informações de usuário
+
 ✔️ Remover usuários
 
 Essas operações seguem o padrão CRUD (Create, Read, Update, Delete).
